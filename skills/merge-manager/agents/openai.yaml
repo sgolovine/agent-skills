@@ -1,0 +1,6 @@
+interface:
+  display_name: "Merge Manager"
+  short_description: "Merge open PRs and update active threads"
+  default_prompt: "Use $merge-manager to merge this project's open PRs and update its active threads."
+policy:
+  allow_implicit_invocation: false

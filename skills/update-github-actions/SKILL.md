@@ -25,7 +25,7 @@ Research each official action before changing it, limit edits to version referen
 6. Update every resolvable occurrence to `@vN`, where `N` is the latest stable major. Replace exact tags, branches, and full SHAs as well as older major tags. Preserve the action name, optional subpath, YAML quoting, indentation, and unrelated comments. Update or remove an inline comment only when it would otherwise claim a stale version. Do not alter non-`actions/*` dependencies or make consumer migration changes beyond the version token.
 7. Leave an occurrence unchanged and mark it `Needs review` when the repository is unavailable, the stable major cannot be established from official evidence, or the reference cannot be safely parsed. Continue with all other actions.
 8. Re-run the scanner and confirm that every resolvable occurrence uses its researched target major. Review the workflow diff for scope, and run `git diff --check` when the project is a Git worktree.
-9. Invoke `$html-report-builder` to create a standalone report at `<project-root>/github-actions-update-report.html`. Follow its component-directory and render-and-verify workflow, and use the content contract in the reference file. Generate the report even when there are no workflows, no matching actions, no changes, or unresolved actions.
+9. Create a standalone report at `<project-root>/github-actions-update-report.html` using the content contract in the reference file. When feasible, verify that it renders at desktop and mobile widths without clipped or overlapping content. Generate the report even when there are no workflows, no matching actions, no changes, or unresolved actions.
 
 ## Completion
 

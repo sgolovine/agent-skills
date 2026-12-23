@@ -22,7 +22,7 @@ For a monorepo, account for every discovered package. Each package must appear i
 
 ## HTML Report Content
 
-Create `<repo-root>/__up_to_speed__/report.html` with the compact grayscale printed-form system from `$html-report-builder`. Use one `h1`, the exact `h2` headings below, and the smallest useful visual forms. A curated structure tree and compact comparison tables are preferable to decorative charts.
+Create `<repo-root>/__up_to_speed__/report.html` in a compact, grayscale printed-form style: square geometry, strong rules, small sans-serif type, and dense tables. Use one `h1`, the exact `h2` headings below, and the smallest useful visual forms. A curated structure tree and compact comparison tables are preferable to decorative charts.
 
 Keep the first viewport useful: report title, repository name and root, generation date, analyzed revision or branch when available, package count, dominant runtime or language, and three to five high-value takeaways.
 

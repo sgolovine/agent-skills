@@ -49,7 +49,7 @@ Do not silently implement migration changes outside the requested version update
 
 ## HTML Report Content
 
-Use `$html-report-builder` components and inline all CSS so the report is portable. Prefer `report-cover`, `metric-summary`, `insight-callout`, `data-table`, section headers, and appendix notes. The report must include:
+Inline all CSS so the report is portable. Use a compact, high-contrast layout with a title block, metric summary, callouts for key risks, data tables, section headers, and closing notes. The report must include:
 
 1. Title, target project, generation date, workflow glob scope, and a concise overall outcome.
 2. Metrics for workflow files scanned, occurrences found, unique repositories, changed occurrences, already-current occurrences, and manual-review items.

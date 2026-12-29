@@ -1,0 +1,6 @@
+interface:
+  display_name: "Full Send Plan"
+  short_description: "Agree on a plan, then ship it end to end"
+  default_prompt: "Use $full-send-plan to plan this task with me, then build, merge, and release it once I approve."
+policy:
+  allow_implicit_invocation: false

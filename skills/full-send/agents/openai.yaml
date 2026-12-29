@@ -1,0 +1,6 @@
+interface:
+  display_name: "Full Send"
+  short_description: "Take a task to a merged PR and release"
+  default_prompt: "Use $full-send to build this task in a worktree, merge the PR, and release if applicable."
+policy:
+  allow_implicit_invocation: false
